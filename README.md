@@ -16,3 +16,5 @@ cd source
 ## License
 
 Licensed under the MIT License. See [`LICENSE`](LICENSE).
+
+The Minecraft client code under `net/minecraft` belongs to Mojang and is not covered by this license.
