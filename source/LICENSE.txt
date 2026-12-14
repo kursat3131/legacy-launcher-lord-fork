@@ -1,11 +1,13 @@
-Copyright 2026 Legacy Launcher developers
+Legacy Launcher
+Copyright (C) 2026 Legacy Launcher developers
 
-License of this project's source code should be considered "All rights reserved"
-and/or "Source available", whatever is applicable in your jurisdiction.
+This program is free software: you can redistribute it and/or modify it under the
+terms of the GNU General Public License as published by the Free Software Foundation,
+either version 3 of the License, or (at your option) any later version.
 
-We honestly don't recommend using this source code directly to build your own Minecraft
-launcher due to a good amount of low quality legacy code (it's called Legacy for a reason),
-but it's a good reference point to understand how to run Minecraft on different platforms
-and what can break along the way.
+This program is distributed in the hope that it will be useful, but WITHOUT ANY
+WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+PARTICULAR PURPOSE. See the GNU General Public License for more details.
 
-Use our code, analyze it, but for God's sake don't create another sloppy clone :)
+The full license text is in the LICENSE file at the root of the repository
+(https://www.gnu.org/licenses/gpl-3.0.html).

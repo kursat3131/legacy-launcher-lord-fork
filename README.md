@@ -15,4 +15,4 @@ cd source
 
 ## License
 
-See [`source/LICENSE.txt`](source/LICENSE.txt).
+Licensed under the GNU General Public License v3.0. See [`LICENSE`](LICENSE).
