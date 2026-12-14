@@ -15,4 +15,4 @@ cd source
 
 ## License
 
-Licensed under the GNU General Public License v3.0. See [`LICENSE`](LICENSE).
+Licensed under the MIT License. See [`LICENSE`](LICENSE).
