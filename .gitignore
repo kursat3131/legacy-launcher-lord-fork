@@ -1,0 +1,7 @@
+# Local test/build workspace (not part of the source repository)
+/tools/
+/test-build/
+/logs/
+/source/packages/*/build/
+*.class
+nul
