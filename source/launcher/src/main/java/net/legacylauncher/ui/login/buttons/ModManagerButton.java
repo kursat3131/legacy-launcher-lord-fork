@@ -9,7 +9,7 @@ public class ModManagerButton extends LocalizableButton implements Blockable {
 
     ModManagerButton(LoginForm loginForm) {
         setToolTipText("loginform.button.settings.mods");
-        setIcon(Images.getIcon48("modmanager"));
+        setIcon(Images.getIcon32("modmanager"));
         addActionListener(e -> loginForm.pane.openModManager());
     }
 

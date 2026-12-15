@@ -164,7 +164,17 @@ public final class Bootstrap {
         bootstrap.setFork(bootstrapParsed.has(fork));
 
         if (bootstrapParsed.has(restartExec)) {
-            bootstrap.setRestartCmd(Collections.singletonList(bootstrapParsed.valueOf(restartExec)));
+            String restartExecValue = bootstrapParsed.valueOf(restartExec);
+            Path bootstrapRoot = bootstrapJar.toAbsolutePath().getParent();
+            bootstrapRoot = bootstrapRoot == null ? null : bootstrapRoot.getParent();
+            if (!Paths.get(restartExecValue).isAbsolute() && bootstrapRoot != null) {
+                // relative paths (e.g. LL.exe) are resolved against the package root, not the JVM cwd
+                Path resolved = bootstrapRoot.resolve(restartExecValue);
+                if (Files.isRegularFile(resolved)) {
+                    restartExecValue = resolved.toString();
+                }
+            }
+            bootstrap.setRestartCmd(Collections.singletonList(restartExecValue));
             log.info("Restart cmd on self update: {}", bootstrap.getRestartCmd());
         } else if ("dmg".equals(bootstrap.getPackageMode())) {
             String appPath = System.getProperty("jpackage.app-path");
